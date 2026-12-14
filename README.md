@@ -20,11 +20,20 @@
   <img src="readme/resumo.jpg" alt="Resumo do treino concluído" width="200">
 </p>
 
-## Novidades da versão 0.17.0
+## Novidades da versão 0.18.0
+
+- **Descanso sempre à vista:** o tempo acompanha você na tela do treino, com +15 s e Pular a um toque.
+- **Tela ligada no treino:** opcional, para o celular não apagar entre as séries.
+- **Vibração no fim do descanso:** opcional, com o app aberto, em aparelhos que permitem (no iPhone, não).
+
+<details>
+<summary>Versão 0.17.0</summary>
 
 - **Capivara marombeira:** acompanha o treino com frases curtas. No Perfil, escolha *De boa*, *Resenha* ou *Desligado*.
 - **Fazer depois:** aparelho ocupado? Adie o exercício com um toque e retome quando quiser.
 - **Registros mais protegidos:** peça ao navegador para não apagar seus dados e restaure backups maiores.
+
+</details>
 
 ## O que dá para fazer
 
