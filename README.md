@@ -21,10 +21,18 @@
   <img src="readme/calendario.jpg" alt="Calendário de treinos do mês" width="200">
 </p>
 
-## Novidades da versão 0.22.0
+## Novidades da versão 0.23.0
+
+- **Tela Hoje mais completa:** além do treino do dia e da semana, agora mostra seu último treino e as refeições de hoje.
+- **Atalhos:** abra o calendário ou registre uma refeição direto da primeira tela.
+
+<details>
+<summary>Versão 0.22.0</summary>
 
 - **Calendário de treinos:** veja o mês inteiro em Evolução. O que foi feito, o que ficou pela metade, os extras e o que vem pela frente.
 - **Toque em um dia** para ver o treino. Fez a ficha de terça na quarta? O calendário mostra.
+
+</details>
 
 <details>
 <summary>Versão 0.21.0</summary>
