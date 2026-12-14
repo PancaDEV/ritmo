@@ -1,53 +1,66 @@
 <p align="center">
-  <img src="logo.svg" alt="RITMO" width="96" height="96">
+  <img src="capivara/biceps.webp" alt="Capivara marombeira, mascote do RITMO, mostrando o bíceps" height="190">
 </p>
 
 <h1 align="center">RITMO</h1>
 
 <p align="center">
   <strong>Treino e alimentação no seu ritmo.</strong><br>
-  App web instalável (PWA) para registrar treinos, séries, descanso e refeições — funciona sem internet.
+  Registre treinos, descanso e refeições no celular. Instala como app e funciona sem internet.
 </p>
 
 <p align="center">
-  <a href="https://pancadev.github.io/ritmo/"><strong>▶ Abrir o app</strong></a>
+  <a href="https://pancadev.github.io/ritmo/"><img src="https://img.shields.io/badge/Abrir_o_app-C7FF18?style=for-the-badge" alt="Abrir o app"></a>
 </p>
 
----
+<p align="center">
+  <img src="readme/hoje.jpg" alt="Tela Hoje, com o treino do dia" width="200">
+  <img src="readme/series.jpg" alt="Registro de séries e cronômetro de descanso" width="200">
+  <img src="readme/fazer-depois.jpg" alt="Exercício adiado com Fazer depois" width="200">
+  <img src="readme/resumo.jpg" alt="Resumo do treino concluído" width="200">
+</p>
+
+## Novidades da versão 0.17.0
+
+- **Capivara marombeira:** acompanha o treino com frases curtas. No Perfil, escolha *De boa*, *Resenha* ou *Desligado*.
+- **Fazer depois:** aparelho ocupado? Adie o exercício com um toque e retome quando quiser.
+- **Registros mais protegidos:** peça ao navegador para não apagar seus dados e restaure backups maiores.
 
 ## O que dá para fazer
 
 | | |
 |---|---|
-| 🏋️ **Treinos** | Fichas prontas ou suas, rotina semanal, séries com carga e repetições, cronômetro de descanso. |
+| 🏋️ **Treinos** | Fichas prontas ou suas, rotina semanal, séries com carga e repetições e atalhos para preencher rápido. |
+| ⏱️ **Descanso** | Cronômetro que começa ao concluir a série, com pausar, reiniciar e +15 s. |
 | 📈 **Evolução** | Histórico por sessão e por exercício, com gráfico da maior carga registrada. |
 | 🎥 **Demonstrações** | Vídeos de execução de um catálogo revisado, carregados só quando você toca. |
-| 🍽️ **Alimentação** | Diário de refeições com totais por dia; o que não foi informado nunca vira zero. |
-| 🔎 **Tabela TACO** | Busca de alimentos com cálculo pela quantidade consumida, inclusive offline. |
+| 🍽️ **Alimentação** | Diário de refeições com totais por dia. O que não foi informado nunca vira zero. |
+| 🔎 **Tabela TACO** | Busca de alimentos com cálculo pela quantidade consumida, inclusive sem internet. |
 | 📦 **Código de barras** | Produtos do Open Food Facts ou cadastrados por você a partir do rótulo. |
 | 🔁 **Repetir e recentes** | Repita uma refeição ou reaproveite alimentos já registrados, sempre com revisão. |
 
 ## Instalar
 
 1. Abra **https://pancadev.github.io/ritmo/** no celular.
-2. **Android (Chrome):** menu ⋮ → *Instalar app*.
-   **iPhone (Safari):** compartilhar → *Adicionar à Tela de Início*.
+2. Adicione à tela inicial:
+   - **Android (Chrome):** menu ⋮ → *Instalar app*.
+   - **iPhone (Safari):** compartilhar → *Adicionar à Tela de Início*.
 3. Pronto: o RITMO abre como um app, inclusive em modo avião.
 
 ## Seus dados
 
-- Ficam **só no seu aparelho** (IndexedDB do navegador). Não há conta, login nem servidor guardando seus registros.
-- Faça **backup** em *Perfil → Exportar backup* e restaure quando quiser.
+- Ficam **só no seu aparelho**. Não há conta, login nem servidor guardando seus registros.
+- Faça backup em *Perfil → Exportar backup* e restaure quando quiser.
 - Sem anúncios e sem rastreamento.
 
 ## Fontes e créditos
 
-- **TACO** — Tabela Brasileira de Composição de Alimentos, 4ª ed. (NEPA/Unicamp, 2011).
-- **Open Food Facts** — dados de produtos sob licença ODbL.
-- Fonte **Sora** — SIL Open Font License (ver `licenses/`).
+- **TACO:** Tabela Brasileira de Composição de Alimentos, 4ª ed. (NEPA/Unicamp, 2011).
+- **Open Food Facts:** dados de produtos sob licença ODbL.
+- **Sora:** fonte sob SIL Open Font License (ver [licença](licenses/Sora-OFL.txt)).
 
 > Os valores nutricionais são informativos e não substituem orientação de nutricionista ou médico.
 
 ---
 
-<p align="center"><sub>Este repositório contém apenas o build publicado do app.</sub></p>
+<p align="center"><sub>Este repositório contém apenas o app pronto. As telas usam dados de exemplo.</sub></p>
