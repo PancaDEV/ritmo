@@ -20,11 +20,19 @@
   <img src="readme/resumo.jpg" alt="Resumo do treino concluído" width="200">
 </p>
 
-## Novidades da versão 0.19.0
+## Novidades da versão 0.20.0
+
+- **Trocar exercício só hoje:** aparelho quebrado ou lotado? Faça outro no lugar, sem mexer na sua ficha. O que você já fez continua registrado.
+- **Catálogo maior:** de 28 para 71 exercícios, com os do mesmo grupo muscular primeiro na hora de trocar.
+
+<details>
+<summary>Versão 0.19.0</summary>
 
 - **Corrigir treino:** digitou 220 em vez de 22? Ajuste carga, repetições e observação de um treino já finalizado.
 - **Treino esquecido aberto:** o RITMO avisa, e você encerra no horário da última série, sem estragar a duração.
 - **Capivara na folga:** ela também aparece no dia de descanso.
+
+</details>
 
 <details>
 <summary>Versão 0.18.0</summary>
