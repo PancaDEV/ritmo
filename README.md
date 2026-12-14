@@ -18,13 +18,22 @@
   <img src="readme/series.jpg" alt="Registro de séries e cronômetro de descanso" width="200">
   <img src="readme/fazer-depois.jpg" alt="Exercício adiado com Fazer depois" width="200">
   <img src="readme/resumo.jpg" alt="Resumo do treino concluído" width="200">
+  <img src="readme/calendario.jpg" alt="Calendário de treinos do mês" width="200">
 </p>
 
-## Novidades da versão 0.21.0
+## Novidades da versão 0.22.0
+
+- **Calendário de treinos:** veja o mês inteiro em Evolução. O que foi feito, o que ficou pela metade, os extras e o que vem pela frente.
+- **Toque em um dia** para ver o treino. Fez a ficha de terça na quarta? O calendário mostra.
+
+<details>
+<summary>Versão 0.21.0</summary>
 
 - **Recordes pessoais:** bateu sua maior carga, ou fez mais repetições com ela? O RITMO mostra na hora e no resumo do treino.
 - **Vídeos de demonstração:** agora nos 71 exercícios do catálogo. Precisam de internet e só carregam quando você toca.
 - **Melhor marca:** o histórico de cada exercício diz qual é a sua e quando aconteceu.
+
+</details>
 
 <details>
 <summary>Versão 0.20.0</summary>
@@ -67,7 +76,7 @@
 |---|---|
 | 🏋️ **Treinos** | Fichas prontas ou suas, rotina semanal, séries com carga e repetições e atalhos para preencher rápido. |
 | ⏱️ **Descanso** | Cronômetro que começa ao concluir a série, com pausar, reiniciar e +15 s. |
-| 📈 **Evolução** | Histórico por sessão e por exercício, com gráfico da maior carga registrada. |
+| 📈 **Evolução** | Histórico por sessão e por exercício, calendário do mês, recordes e gráfico da maior carga registrada. |
 | 🎥 **Demonstrações** | Vídeos de execução de um catálogo revisado, carregados só quando você toca. |
 | 🍽️ **Alimentação** | Diário de refeições com totais por dia. O que não foi informado nunca vira zero. |
 | 🔎 **Tabela TACO** | Busca de alimentos com cálculo pela quantidade consumida, inclusive sem internet. |
