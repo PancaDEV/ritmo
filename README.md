@@ -20,10 +20,19 @@
   <img src="readme/resumo.jpg" alt="Resumo do treino concluído" width="200">
 </p>
 
-## Novidades da versão 0.20.0
+## Novidades da versão 0.21.0
+
+- **Recordes pessoais:** bateu sua maior carga, ou fez mais repetições com ela? O RITMO mostra na hora e no resumo do treino.
+- **Vídeos de demonstração:** agora nos 71 exercícios do catálogo. Precisam de internet e só carregam quando você toca.
+- **Melhor marca:** o histórico de cada exercício diz qual é a sua e quando aconteceu.
+
+<details>
+<summary>Versão 0.20.0</summary>
 
 - **Trocar exercício só hoje:** aparelho quebrado ou lotado? Faça outro no lugar, sem mexer na sua ficha. O que você já fez continua registrado.
 - **Catálogo maior:** de 28 para 71 exercícios, com os do mesmo grupo muscular primeiro na hora de trocar.
+
+</details>
 
 <details>
 <summary>Versão 0.19.0</summary>
