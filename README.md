@@ -20,11 +20,20 @@
   <img src="readme/resumo.jpg" alt="Resumo do treino concluído" width="200">
 </p>
 
-## Novidades da versão 0.18.0
+## Novidades da versão 0.19.0
+
+- **Corrigir treino:** digitou 220 em vez de 22? Ajuste carga, repetições e observação de um treino já finalizado.
+- **Treino esquecido aberto:** o RITMO avisa, e você encerra no horário da última série, sem estragar a duração.
+- **Capivara na folga:** ela também aparece no dia de descanso.
+
+<details>
+<summary>Versão 0.18.0</summary>
 
 - **Descanso sempre à vista:** o tempo acompanha você na tela do treino, com +15 s e Pular a um toque.
 - **Tela ligada no treino:** opcional, para o celular não apagar entre as séries.
 - **Vibração no fim do descanso:** opcional, com o app aberto, em aparelhos que permitem (no iPhone, não).
+
+</details>
 
 <details>
 <summary>Versão 0.17.0</summary>
