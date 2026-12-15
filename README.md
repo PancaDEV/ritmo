@@ -28,6 +28,7 @@
 - **Começar do teu jeito:** com as fichas de exemplo, criando o teu próprio treino ou deixando para depois.
 - **Perfil novo:** teu nome, objetivo e frequência no topo, e as opções organizadas em grupos.
 - **Saudação com teu nome** na tela Hoje.
+- **Dê um nome para a capivara:** Capi, Maromba, Creatino… ou o que tu quiser.
 
 <details>
 <summary>Versão 0.25.0</summary>
