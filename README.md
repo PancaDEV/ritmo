@@ -22,13 +22,22 @@
   <img src="readme/calendario.jpg" alt="Calendário de treinos do mês" width="200">
 </p>
 
-## Novidades da versão 0.26.0
+## Novidades da versão 0.27.0
+
+- **Minha capivara:** em Perfil → Capivara, vista tua capivara com os acessórios que teus treinos liberam.
+- **Cinco acessórios:** munhequeiras (10 treinos), óculos escuros (25), regata exclusiva (50), faixa dourada (100) e corrente de marombeiro (200). Combine como quiser.
+- **O que já foi feito conta:** os treinos do teu histórico já valem.
+
+<details>
+<summary>Versão 0.26.0</summary>
 
 - **Boas-vindas com a capivara:** no primeiro acesso, uma apresentação rápida pergunta como te chamar, tua missão, quantos dias por semana e como quer começar. Tudo opcional, dá para pular.
 - **Começar do teu jeito:** com as fichas de exemplo, criando o teu próprio treino ou deixando para depois.
 - **Perfil novo:** teu nome, objetivo e frequência no topo, e as opções organizadas em grupos.
 - **Saudação com teu nome** na tela Hoje.
 - **Dê um nome para a capivara:** Capi, Maromba, Creatino… ou o que tu quiser.
+
+</details>
 
 <details>
 <summary>Versão 0.25.0</summary>
