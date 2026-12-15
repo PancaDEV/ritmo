@@ -22,13 +22,24 @@
   <img src="readme/calendario.jpg" alt="Calendário de treinos do mês" width="200">
 </p>
 
-## Novidades da versão 0.28.0
+## Novidades da versão 0.28.1
+
+- **Minha semana:** planeja treinos, corridas, pedaladas e caminhadas de segunda a domingo, quantas quiser no mesmo dia.
+- **Meta se quiser:** por distância, por duração ou sem meta. Depois de registrar, vê o planejado ao lado do realizado.
+- **Mudou o plano?** Move, troca ou tira uma atividade só nesta semana ou também nas próximas.
+- **Fez algo fora do plano?** Registra como extra ou associa ao que estava planejado.
+- **Tuas fichas continuam** nos mesmos dias de antes.
+
+<details>
+<summary>Versão 0.28.0</summary>
 
 - **Mais que musculação:** conta pro RITMO o que tu pratica: musculação, corrida, ciclismo ou caminhada. Uma ou várias.
 - **Registrar atividade:** anota distância e tempo e o app calcula o ritmo ou a velocidade na hora.
 - **Evolução junta:** treinos, corridas, pedaladas e caminhadas num histórico só, com filtro por modalidade e por período.
 - **Tudo conta pra capivara:** qualquer atividade ajuda a liberar os acessórios.
 - **Só musculação?** Teu uso continua o mesmo, com as mesmas fichas e o mesmo histórico.
+
+</details>
 
 <details>
 <summary>Versão 0.27.0</summary>
