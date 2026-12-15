@@ -22,13 +22,24 @@
   <img src="readme/calendario.jpg" alt="Calendário de treinos do mês" width="200">
 </p>
 
-## Novidades da versão 0.28.1
+## Novidades da versão 0.28.2
+
+- **Minhas metas:** escolhe uma meta geral da semana, uma para cada esporte, ou as duas. É opcional.
+- **Do teu jeito:** dias ativos, tempo, distância, sessões ou treinos, e o progresso se calcula sozinho.
+- **Semana diferente?** Muda ou suspende a meta só nesta semana; na próxima ela volta ao normal.
+- **Últimas 4 semanas:** um gráfico simples em cada esporte.
+- **Bateu a meta?** A capivara comemora contigo.
+
+<details>
+<summary>Versão 0.28.1</summary>
 
 - **Minha semana:** planeja treinos, corridas, pedaladas e caminhadas de segunda a domingo, quantas quiser no mesmo dia.
 - **Meta se quiser:** por distância, por duração ou sem meta. Depois de registrar, vê o planejado ao lado do realizado.
 - **Mudou o plano?** Move, troca ou tira uma atividade só nesta semana ou também nas próximas.
 - **Fez algo fora do plano?** Registra como extra ou associa ao que estava planejado.
 - **Tuas fichas continuam** nos mesmos dias de antes.
+
+</details>
 
 <details>
 <summary>Versão 0.28.0</summary>
