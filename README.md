@@ -14,6 +14,7 @@
 </p>
 
 <p align="center">
+  <img src="readme/apresentacao.jpg" alt="Boas-vindas da capivara no primeiro acesso" width="200">
   <img src="readme/hoje.jpg" alt="Tela Hoje, com o treino do dia" width="200">
   <img src="readme/series.jpg" alt="Registro de séries e cronômetro de descanso" width="200">
   <img src="readme/fazer-depois.jpg" alt="Exercício adiado com Fazer depois" width="200">
@@ -21,10 +22,20 @@
   <img src="readme/calendario.jpg" alt="Calendário de treinos do mês" width="200">
 </p>
 
-## Novidades da versão 0.25.0
+## Novidades da versão 0.26.0
+
+- **Boas-vindas com a capivara:** no primeiro acesso, uma apresentação rápida pergunta como te chamar, tua missão, quantos dias por semana e como quer começar. Tudo opcional, dá para pular.
+- **Começar do teu jeito:** com as fichas de exemplo, criando o teu próprio treino ou deixando para depois.
+- **Perfil novo:** teu nome, objetivo e frequência no topo, e as opções organizadas em grupos.
+- **Saudação com teu nome** na tela Hoje.
+
+<details>
+<summary>Versão 0.25.0</summary>
 
 - **Halteres de 1 em 1 kg:** nos exercícios com halteres, os botões − e + mudam a carga de 1 em 1 kg.
 - **Parcial que conta:** se faltaram no máximo 2 exercícios, o treino conta na semana. No histórico ele continua marcado como Parcial.
+
+</details>
 
 <details>
 <summary>Versão 0.24.0</summary>
