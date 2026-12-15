@@ -21,10 +21,19 @@
   <img src="readme/calendario.jpg" alt="Calendário de treinos do mês" width="200">
 </p>
 
-## Novidades da versão 0.24.0
+## Novidades da versão 0.25.0
+
+- **Halteres de 1 em 1 kg:** nos exercícios com halteres, os botões − e + mudam a carga de 1 em 1 kg.
+- **Parcial que conta:** se faltaram no máximo 2 exercícios, o treino conta na semana. No histórico ele continua marcado como Parcial.
+
+<details>
+<summary>Versão 0.24.0</summary>
+
 
 - **Resumo do mês:** em Evolução, quantos treinos, quanto tempo e quantas semanas seguidas você treinou.
 - **Conquistas:** primeiro treino, 10 treinos, recordes, semanas seguidas e horas de treino, com a data em que você chegou lá e quanto falta para a próxima.
+
+</details>
 
 <details>
 <summary>Versão 0.23.0</summary>
