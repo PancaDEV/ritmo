@@ -22,13 +22,22 @@
   <img src="readme/calendario.jpg" alt="Calendário de treinos do mês" width="200">
 </p>
 
-## Novidades da versão 0.28.2
+## Novidades da versão 0.28.3
+
+- **Cronômetro** para corrida, ciclismo e caminhada. Dá para pausar, continuar e revisar antes de salvar.
+- **Meta de tempo opcional** com o progresso no anel. O cronômetro continua quando a meta é atingida.
+- **Distância manual** em km. O RITMO calcula o ritmo ou a velocidade média com o tempo ativo, sem GPS.
+
+<details>
+<summary>Versão 0.28.2</summary>
 
 - **Minhas metas:** escolhe uma meta geral da semana, uma para cada esporte, ou as duas. É opcional.
 - **Do teu jeito:** dias ativos, tempo, distância, sessões ou treinos, e o progresso se calcula sozinho.
 - **Semana diferente?** Muda ou suspende a meta só nesta semana; na próxima ela volta ao normal.
 - **Últimas 4 semanas:** um gráfico simples em cada esporte.
 - **Bateu a meta?** A capivara comemora contigo.
+
+</details>
 
 <details>
 <summary>Versão 0.28.1</summary>
