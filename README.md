@@ -22,11 +22,20 @@
   <img src="readme/calendario.jpg" alt="Calendário de treinos do mês" width="200">
 </p>
 
-## Novidades da versão 0.29.0
+## Novidades da versão 0.30.0
+
+- **Séries de aquecimento:** inclui na ficha, com repetições, carga e descanso, ou só na hora do treino. É opcional.
+- **Separadas do treino:** aparecem como A1, A2… antes das séries e não mexem em recordes, cargas, metas nem conquistas.
+- **Sem cobrança:** dá para pular quando quiser. O que tu fizer fica no histórico, com a chaminha do lado.
+
+<details>
+<summary>Versão 0.29.0</summary>
 
 - Em **Hoje**, toque nos ajustes ao lado do logo para escolher e ordenar os cartões.
 - Veja dias ativos, atividades e tempo da semana. Um treino em andamento sempre volta ao topo.
 - Confira os totais de alimentação. Para acompanhar o progresso, preencha suas metas diárias em **Personalizar início**.
+
+</details>
 
 <details>
 <summary>Versão 0.28.3</summary>
