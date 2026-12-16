@@ -22,12 +22,22 @@
   <img src="readme/calendario.jpg" alt="Calendário de treinos do mês" width="200">
 </p>
 
-## Novidades da versão 0.30.2
+## Novidades da versão 0.30.3
+
+- **Evolução da musculação mais completa:** treinos, tempo, volume e recordes do período, com a diferença para o período anterior quando dá para comparar.
+- **Consistência:** as últimas 12 semanas num quadro só. Toca num dia e vê o que tu fez.
+- **Cinco gráficos por exercício:** carga máxima, volume, repetições, esforço e 1RM estimado, um de cada vez.
+- **Comparar séries:** escolhe duas séries do mesmo exercício e vê lado a lado carga, repetições, esforço e volume.
+
+<details>
+<summary>Versão 0.30.2</summary>
 
 - **Esforço por série:** depois de concluir, marca com um toque como foi. Escolhe entre RIR (quantas reps ainda dava pra fazer) e RPE (esforço de 1 a 10).
 - **Só se tu quiser:** vem desligado. Liga em Perfil → Treinos. Dá pra pular, corrigir ou apagar em qualquer série.
 - **Sem atrapalhar o treino:** a série já fica salva e o descanso começa igual.
 - **No histórico:** o esforço aparece ao lado de cada série em que foi marcado.
+
+</details>
 
 <details>
 <summary>Versão 0.30.1</summary>
