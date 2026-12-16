@@ -22,11 +22,20 @@
   <img src="readme/calendario.jpg" alt="Calendário de treinos do mês" width="200">
 </p>
 
-## Novidades da versão 0.28.3
+## Novidades da versão 0.29.0
+
+- Em **Hoje**, toque nos ajustes ao lado do logo para escolher e ordenar os cartões.
+- Veja dias ativos, atividades e tempo da semana. Um treino em andamento sempre volta ao topo.
+- Confira os totais de alimentação. Para acompanhar o progresso, preencha suas metas diárias em **Personalizar início**.
+
+<details>
+<summary>Versão 0.28.3</summary>
 
 - **Cronômetro** para corrida, ciclismo e caminhada. Dá para pausar, continuar e revisar antes de salvar.
 - **Meta de tempo opcional** com o progresso no anel. O cronômetro continua quando a meta é atingida.
 - **Distância manual** em km. O RITMO calcula o ritmo ou a velocidade média com o tempo ativo, sem GPS.
+
+</details>
 
 <details>
 <summary>Versão 0.28.2</summary>
