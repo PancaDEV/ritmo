@@ -22,11 +22,21 @@
   <img src="readme/calendario.jpg" alt="Calendário de treinos do mês" width="200">
 </p>
 
-## Novidades da versão 0.30.0
+## Novidades da versão 0.30.1
+
+- **Superséries:** junta dois exercícios da ficha e faz um logo depois do outro, rodada por rodada.
+- **Descanso só depois da dupla:** tu escolhes o tempo, ou deixa desligado.
+- **Aparelho ocupado?** Troca um dos exercícios, deixa a dupla pra depois ou separa só hoje. A ficha não muda.
+- **Cada exercício com o seu histórico:** cargas, recordes e gráficos continuam separados.
+
+<details>
+<summary>Versão 0.30.0</summary>
 
 - **Séries de aquecimento:** inclui na ficha, com repetições, carga e descanso, ou só na hora do treino. É opcional.
 - **Separadas do treino:** aparecem como A1, A2… antes das séries e não mexem em recordes, cargas, metas nem conquistas.
 - **Sem cobrança:** dá para pular quando quiser. O que tu fizer fica no histórico, com a chaminha do lado.
+
+</details>
 
 <details>
 <summary>Versão 0.29.0</summary>
