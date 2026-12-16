@@ -22,12 +22,22 @@
   <img src="readme/calendario.jpg" alt="Calendário de treinos do mês" width="200">
 </p>
 
-## Novidades da versão 0.30.1
+## Novidades da versão 0.30.2
+
+- **Esforço por série:** depois de concluir, marca com um toque como foi. Escolhe entre RIR (quantas reps ainda dava pra fazer) e RPE (esforço de 1 a 10).
+- **Só se tu quiser:** vem desligado. Liga em Perfil → Treinos. Dá pra pular, corrigir ou apagar em qualquer série.
+- **Sem atrapalhar o treino:** a série já fica salva e o descanso começa igual.
+- **No histórico:** o esforço aparece ao lado de cada série em que foi marcado.
+
+<details>
+<summary>Versão 0.30.1</summary>
 
 - **Superséries:** junta dois exercícios da ficha e faz um logo depois do outro, rodada por rodada.
 - **Descanso só depois da dupla:** tu escolhes o tempo, ou deixa desligado.
 - **Aparelho ocupado?** Troca um dos exercícios, deixa a dupla pra depois ou separa só hoje. A ficha não muda.
 - **Cada exercício com o seu histórico:** cargas, recordes e gráficos continuam separados.
+
+</details>
 
 <details>
 <summary>Versão 0.30.0</summary>
