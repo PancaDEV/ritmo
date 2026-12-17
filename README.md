@@ -22,12 +22,23 @@
   <img src="readme/calendario.jpg" alt="Calendário de treinos do mês" width="200">
 </p>
 
-## Novidades da versão 0.30.3
+## Novidades da versão 0.30.4
+
+- **Mapa muscular:** vê no corpo, de frente e de costas, quais músculos tiveram mais séries na semana, em 30 ou 90 dias ou em todo o histórico.
+- **Diretas e indiretas:** o músculo principal de um lado, os que participam junto do outro. Uma série continua sendo uma série.
+- **Distribuição:** todos os grupos em ordem, com as séries de cada um. Toca num músculo e vê exercícios, volume e as últimas quatro semanas.
+- **Do teu jeito:** escolhe os músculos dos exercícios que tu criou ou muda os que já vêm prontos, só daqui pra frente ou também no que já foi registrado.
+- **Dois modelos:** masculino ou feminino, tu escolhes qual quer ver, no Perfil ou no próprio mapa. Só muda o desenho.
+
+<details>
+<summary>Versão 0.30.3</summary>
 
 - **Evolução da musculação mais completa:** treinos, tempo, volume e recordes do período, com a diferença para o período anterior quando dá para comparar.
 - **Consistência:** as últimas 12 semanas num quadro só. Toca num dia e vê o que tu fez.
 - **Cinco gráficos por exercício:** carga máxima, volume, repetições, esforço e 1RM estimado, um de cada vez.
 - **Comparar séries:** escolhe duas séries do mesmo exercício e vê lado a lado carga, repetições, esforço e volume.
+
+</details>
 
 <details>
 <summary>Versão 0.30.2</summary>
@@ -238,6 +249,7 @@
 
 - **TACO:** Tabela Brasileira de Composição de Alimentos, 4ª ed. (NEPA/Unicamp, 2011).
 - **Open Food Facts:** dados de produtos sob licença ODbL.
+- **Corpo do mapa muscular:** desenhos próprios do RITMO.
 - **Sora:** fonte sob SIL Open Font License (ver [licença](licenses/Sora-OFL.txt)).
 
 > Os valores nutricionais são informativos e não substituem orientação de nutricionista ou médico.
